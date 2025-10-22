@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+    <title>M-pay</title>
+</head>
+<body>
+    <div class="appname">
+        <h1>PayZoop</h1>
+    </div>
+    <nav class="horizontal-navbar">
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="payment/">Payment</a></li>
+            <li><a href="transactions/">Transactions</a></li>
+            <li><a href="delete/">Delete Transactions</a></li>
+            <li><a href="about/">About Us</a></li>
+        </ul>
+    </nav>
+    <div class='left-content'>
+        <p>PayZoop is a sleek and secure online payment platform designed to simplify digital transactions for individuals and businesses. It offers fast, seamless integration with e-commerce stores, allowing users to make purchases or send money instantly. PayZoop supports multiple payment methods including credit/debit cards, UPI, and wallets, with strong encryption to protect user data. Its intuitive interface ensures smooth navigation across desktop and mobile devices. Designed with scalability in mind, PayZoop suits startups as well as large enterprises. With real-time transaction tracking, customer support, and customizable checkout features, PayZoop is redefining the future of secure online payments in India and beyond.
+</p>
+    </div>
+    <div class="right-content">
+        <img src="static/assets/mobile.svg" alt=" Mobile pay" >
+    </div>
+</body>
+</html>

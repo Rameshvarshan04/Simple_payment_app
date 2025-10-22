@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+    <title>Payment</title>
+</head>
+<body>
+    <div class="title-name">
+        <h1>Payment</h1>
+    </div>
+    <div class="container1">
+        <form action="/payment/adddb/" method="GET">
+            <label for="nameame">Name</label>
+            <input type="text" name="text1" placeholder="Enter your Name" required> <br>
+            <label for="phone2numeric">Phone number </label>
+            <input type="tel" name="num1" placeholder="Enter Phone number" required><br>
+            <label for="Amount">Amount</label>
+            <input type="number" name="num2" placeholder="Enter the Amount" min = 1 max=100000 required><br>
+            <input type="submit" value="Pay">
+        </form>
+    </div>    
+</body>
+</html>

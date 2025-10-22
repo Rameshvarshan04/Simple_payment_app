@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+    <title>Transactions</title>
+</head>
+<body>
+    <div class="title">
+        <h1>Transactions Records</h1>
+    </div>
+    <div class="table">
+        {% if myentry %}
+            <table border="5" width="100%">
+                    <tr>
+                        <th>Serial No</th> 
+                        <th>Name</th> 
+                        <th>Phone number</th> 
+                        <th>Amount</th> 
+                        <th>Date</th> 
+                    </tr>
+                
+                {% for x in myentry %}
+                <tr>
+                    <td>{{forloop.counter}}</td> 
+                    <td>{{x.name}}</td> 
+                    <td>{{x.phone}}</td> 
+                    <td>{{x.amount}}</td> 
+                    <td>{{ x.date|date:"d-m-Y h:i:A" }}</td>
+    
+                </tr>
+                {% endfor %}
+            
+            </table>
+       {% else %}  
+          <h2>No transactions found</h2>
+       {% endif %}
+    </div>    
+</body>
+</html>
